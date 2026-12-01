@@ -22,6 +22,12 @@ val admobBannerId = ads.getProperty("admob.bannerId", "ca-app-pub-39402560999425
 
 android {
     namespace = "io.github.drcrck.openlan"
+
+    // IzzyOnDroid / F-Droid: no encrypted Google dependency blob in the APK signing block
+    dependenciesInfo {
+        includeInApk = false
+        includeInBundle = false
+    }
     compileSdk {
         version = release(36)
     }
